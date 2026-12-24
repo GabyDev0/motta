@@ -1,0 +1,6 @@
+<svg viewBox="0 0 36 36" class="h-5 w-5" fill="none" aria-hidden="true">
+  <!-- Círculo negro de fondo -->
+  <circle cx="18" cy="18" r="18" fill="#000000" />
+  <!-- Letra M (desplazada +2 en X y +2 en Y) -->
+  <path d="M8 26V11l10 10L28 11v15" stroke="#c9f53f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
